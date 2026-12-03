@@ -10,7 +10,14 @@
 uv sync --locked
 ```
 
-需要 GitHub 仓库地址时，从 GitHub 复制克隆链接。若通过 Git bundle 迁移，在下载文件所在目录执行 `git clone -b chore/codex-cli-migration ./investment-discipline-assistant.bundle investment-discipline-assistant`，然后进入目录。使用 Codex CLI 时，在此目录运行 `codex`。项目约定见 [AGENTS.md](./AGENTS.md)。
+从 GitHub 获取当前开发分支后，在仓库根目录执行上面的安装命令。
+
+```sh
+git clone --branch chore/codex-cli-migration https://github.com/252319241-wq/Investment-Discipline527.git
+cd Investment-Discipline527
+```
+
+项目约定见 [AGENTS.md](./AGENTS.md)。
 
 ## 配置与启动
 
