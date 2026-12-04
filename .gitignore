@@ -1,0 +1,53 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.direnv/
+*.pem
+*.key
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.crt
+id_rsa*
+id_ed25519*
+
+# Local user data, backups and exports
+/data/
+/private/
+/exports/
+/backups/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.csv
+*.log
+
+# Dependencies, caches and build products
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage*
+build/
+dist/
+target/
+node_modules/
+.gradle/
+local.properties
+*.apk
+*.aab
+
+# Editor, operating system and session files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.codex/
+.codex-attachments/

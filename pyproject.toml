@@ -1,0 +1,12 @@
+[project]
+name = "investment-discipline-assistant-poc"
+version = "0.1.0"
+description = "Local market data and investment discipline prototypes"
+requires-python = ">=3.11.5"
+dependencies = [
+    "akshare==1.20.73",
+    "tzdata; sys_platform == 'win32'",
+]
+
+[tool.uv]
+package = false
